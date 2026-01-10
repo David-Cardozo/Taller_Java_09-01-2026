@@ -10,10 +10,5 @@ package taller09_01_2026;
  */
 public class Clinica_David_Carrillo {
 
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String args[]) {
-        // TODO code application logic here
-    }
+   
 }
